@@ -1,0 +1,146 @@
+
+/* Crema: #fef4e8  Negro: #1a1a1a  Vino1: #970747 Vino2: #660530 */
+
+#banner{
+    position: relative;
+}
+
+#banner img{
+    width: 100%;
+    height: auto;
+    margin-top: 90px;
+}
+
+#banner .letraBanner{
+    position: absolute;
+    top: 15%;
+    left: 30%;
+    color: #970747;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+#banner .letraBanner h1{
+    font-size: 2.5em;
+    text-align: left;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.postres h1{
+    font-size: 3em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.postres p{
+    font-size: 1.2em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.postres img{
+    height: 250px;
+}
+
+.queques .album{
+    background-color: #970747;
+}
+
+.queques h1{
+    font-size: 3em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #fef4e8;
+}
+
+.queques p{
+    font-size: 1.2em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.queques img{
+    height: 250px;
+}
+
+
+.card-img-container {
+    overflow: hidden;          /* Evita que la imagen se desborde */
+    height: 200px;             /* Ajusta según tu diseño */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img-top {
+    transition: transform 0.3s ease-in-out;
+    width: 100%;
+    height: auto;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.1); /* Zoom al pasar el mouse */
+}
+
+.card {
+    overflow: hidden; /* Evita que la imagen se desborde */
+    border-radius: 8px; 
+}
+
+/**************************************/
+
+
+/*AJUSTES RESPONSIVE*/
+
+@media (min-width: 1500px){
+    #banner .letraBanner h1{
+    font-size: 2.5em;
+    }
+}
+
+@media (min-width: 780px) and (max-width: 900px){
+    #banner .letraBanner h1{
+    font-size: 1.5em;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 780px){
+    #banner .letraBanner h1{
+    font-size: 1.2em;
+    }
+    .postres h1{
+    font-size: 2.5em;
+    }
+    .queques h1{
+    font-size: 2.5em;
+    }
+}
+
+@media (min-width: 415px) and (max-width: 576px){
+    #banner .letraBanner h1{
+    font-size: 0.9em;
+    }
+    .postres h1{
+    font-size: 2em;
+    }
+    .queques h1{
+    font-size: 2em;
+    }
+}
+
+@media(max-width: 414px){
+    #banner .letraBanner h1{
+    font-size: 0.8em;
+    }
+    .postres h1{
+    font-size: 1.5em;
+    }
+    .queques h1{
+    font-size: 1.5em;
+    }
+    
+}

@@ -1,0 +1,243 @@
+/* Crema: #fef4e8  Negro: #1a1a1a  Vino1: #970747 Vino2: #660530 */
+
+#banner_sn{
+    position: relative;
+}
+
+#banner_sn img{
+    width: 100%;
+    height: auto;
+    margin-top: 90px;
+}
+
+#banner_sn .letraBanner{
+    position: absolute;
+    top: 15%;
+    left: 30%;
+    color: #970747;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+#banner_sn .letraBanner h1{
+    font-size: 2.5em;
+    text-align: left;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.cuadro03{
+    overflow: hidden;         /* Recorta el exceso de imagen */
+    border-radius: 8px;
+    position: relative;   /* Necesario para z-index */
+    z-index: 0; 
+}
+
+.imgIntro{
+    width: 100%;
+    transition: transform 0.3s ease; /* Suaviza la animación */
+}
+
+.imgIntro:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    z-index: 0; 
+}
+
+.cuadro03 p{
+    margin-left: 5%;
+}
+
+.cuadro04{
+    width: 100%;
+    height: auto;
+    margin-left: -25%; /* Ajusta según el grado de "invasión" */
+    z-index: 1;  /*Asegura que el texto esté por encima */
+    position: relative;   /* Necesario para z-index */
+    background-color: white; /* Para que se vea sobre la imagen */
+    border-radius: 8px;
+}
+
+.cuadro04 button{
+    border-radius: 8px;
+    color: #970747;
+    background-color: #fef4e8;
+    border-color: #1a1a1a;
+    border-width: 0.1em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    object-fit: cover;        /* Mantiene el aspecto dentro del contenedor */
+    transition: transform 0.3s ease;
+}
+
+.cuadro04 button:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    background-color: #fef4e8;
+    color: #970747;
+    border-color: #1a1a1a;
+}
+
+.cuadro04 button:active {
+    background-color: #970747 !important;  /* Fondo al hacer clic */
+    color: #fef4e8 !important;               /* Color del texto */
+    border-color: #1a1a1a !important;      /* Color del borde */
+    transform: scale(0.98);     /* Efecto de presión */
+}
+
+.cuadro05{
+    width: 100%;
+    height: auto;
+    margin-left: 25%; /* Ajusta según el grado de "invasión" */
+    z-index: 1;  /*Asegura que el texto esté por encima */
+    position: relative;   /* Necesario para z-index */
+    background-color: white; /* Para que se vea sobre la imagen */
+    border-radius: 8px;
+}
+
+
+.cuadro05 button{
+    border-radius: 8px;
+    color: #970747;
+    background-color: #fef4e8;
+    border-color: #1a1a1a;
+    border-width: 0.1em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    object-fit: cover;        /* Mantiene el aspecto dentro del contenedor */
+    transition: transform 0.3s ease;
+}
+
+.cuadro05 button:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    background-color: #fef4e8;
+    color: #970747;
+    border-color: #1a1a1a;
+}
+
+.cuadro05 button:active {
+    background-color: #970747 !important;  /* Fondo al hacer clic */
+    color: #fef4e8 !important;               /* Color del texto */
+    border-color: #1a1a1a !important;      /* Color del borde */
+    transform: scale(0.98);     /* Efecto de presión */
+}
+
+
+.accordion-button {
+    border: 2px solid #1a1a1a;
+    border-radius: 8px !important;
+    color: #1a1a1a;
+    background-color: #fef4e8;
+    box-shadow: none; /* Quita sombra azul */
+}
+
+/* Quita cualquier borde entre items si los hay */
+.accordion-item {
+    border: none;
+}
+
+/* Botón del acordeón cuando está activo (abierto) */
+.accordion-button:not(.collapsed) {
+    background-color: #970747;
+    color: #fef4e8;
+}
+
+/* Quitar sombra azul que pone Bootstrap */
+.accordion-button:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+/* Ícono del acordeón (la flechita) en color crema */
+.accordion-button::after {
+    /* Asegura que el icono pueda cambiar de color si es un SVG con currentColor */
+    color: #970747;
+}
+
+/* Ícono cuando está colapsado (para mantener el mismo color) */
+.accordion-button.collapsed::after {
+    filter: none; /* Quita el blanco invertido */
+    color: #970747; /* Aplica el vino */
+}
+
+/* Estilo de hover igual al activo */
+.accordion-button:hover {
+    background-color: #970747;
+    color: #fef4e8;
+}
+
+/*AJUSTES RESPONSIVE*/
+
+
+
+@media (min-width: 994px) and (max-width: 1024px){
+    
+}
+
+@media (max-width: 992px) {
+    
+    footer{
+        margin-top: 100px;
+    }
+}
+
+
+@media (min-width: 780px) and (max-width: 993px){
+    
+    #banner_sn .letraBanner h1{
+    font-size: 1.5em;
+    }
+    .cuadro04{
+        margin-left: 0%;
+    }
+    .cuadro05{
+        margin-left: 0%;
+    }
+}
+
+
+@media (min-width: 576px) and (max-width: 780px){
+    
+    #banner_sn .letraBanner h1{
+    font-size: 1.2em;
+    }
+    .cuadro04{
+        margin-left: 0%;
+    }
+    .cuadro05{
+        margin-left: 0%;
+    }
+}
+
+
+@media (min-width: 415px) and (max-width: 576px){
+    
+    #banner_sn .letraBanner h1{
+    font-size: 0.9em;
+    }
+    .cuadro04{
+        margin-left: 0%;
+    }
+    .cuadro05{
+        margin-left: 0%;
+    }
+    
+}
+
+
+@media(max-width: 414px){
+
+    #banner_sn img{
+    width: 100%;
+    height: auto;
+    }
+    #banner_sn .letraBanner h1{
+    font-size: 0.9em;
+    }
+    .cuadro04{
+        margin-left: 0%;
+    }
+    .cuadro05{
+        margin-left: 0%;
+    }
+}

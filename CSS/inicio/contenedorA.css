@@ -1,0 +1,133 @@
+.cuadro01{
+    overflow: hidden;         /* Recorta el exceso de imagen */
+    border-radius: 8px;
+    position: relative;   /* Necesario para z-index */
+    z-index: 0; 
+}
+
+.imgIntro{
+    width: 100%;
+    transition: transform 0.3s ease; /* Suaviza la animación */
+}
+
+.imgIntro:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    z-index: 0; 
+}
+
+.cuadro02{
+    width: 100%;
+    height: auto;
+    margin-left: -25%; /* Ajusta según el grado de "invasión" */
+    z-index: 1;  /*Asegura que el texto esté por encima */
+    position: relative;   /* Necesario para z-index */
+    background-color: white; /* Para que se vea sobre la imagen */
+    border-radius: 8px;
+}
+
+.container h2{
+    font-size: 1.8em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    color: #970747;
+    margin: 2% 0;
+}
+
+.container h3{
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #970747;
+    margin: 2% 0;
+}
+
+.container p{
+    font-size: 1em;
+    text-align: justify;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    color: #1a1a1a;
+}
+
+.container a{
+    text-decoration: none;
+}
+
+.cuadro02 button{
+    border-radius: 8px;
+    color: #970747;
+    background-color: #fef4e8;
+    border-color: #1a1a1a;
+    border-width: 0.1em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    object-fit: cover;        /* Mantiene el aspecto dentro del contenedor */
+    transition: transform 0.3s ease;
+}
+
+.cuadro02 button:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    background-color: #fef4e8;
+    color: #970747;
+    border-color: #1a1a1a;
+}
+
+.cuadro02 button:active {
+    background-color: #970747 !important;  /* Fondo al hacer clic */
+    color: #fef4e8 !important;               /* Color del texto */
+    border-color: #1a1a1a !important;      /* Color del borde */
+    transform: scale(0.98);     /* Efecto de presión */
+}
+
+/*----------------------------*/
+
+/*AJUSTES RESPONSIVE*/
+
+@media (min-width: 992px) and (max-width: 1199px){
+    .container h2{
+    font-size: 1.5em;
+    }
+    .container h3{
+    font-size: 1.1em;
+    }
+    .container p{
+    font-size: 0.9em;
+    }
+    .cuadro02{
+        margin-left: -25%;
+    }
+}
+
+@media (max-width: 992px){
+    .cuadro01{
+        margin-left: 3%;
+    }
+    .cuadro02{
+        margin-left: 0%;
+        width: 104%;
+    }
+}
+
+@media (max-width: 576px){
+    .contenedorA .col-12{
+        padding-left: 5%;
+        padding-right: 7%
+    }
+    .contenedorA .col-12 h2{
+        font-size: 1.4em;
+    }
+    .contenedorA .col-12 h3{
+        font-size: 0.9em;
+    }
+    .contenedorA .col-12 button{
+        margin-left: 30%;
+    }
+    .contenedorA a{
+    margin-right: 20%;
+    margin-top: 15%;
+    }
+    .cuadro02{
+        margin-bottom: -25%;
+    }
+}

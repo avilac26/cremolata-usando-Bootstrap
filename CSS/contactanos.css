@@ -1,0 +1,106 @@
+/* Crema: #fef4e8  Negro: #1a1a1a  Vino1: #970747 Vino2: #660530 */
+
+ul{
+    list-style: none;
+}
+
+.titulo{
+    padding: 3% 0;
+}
+
+h1{
+    font-size: 3em;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.form-label{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.form-select {
+    background-color: white;      /* color de fondo */
+    color: #1a1a1a;                 /* color del texto */
+    border: 0.5px solid #1a1a1a;      /* color del borde */
+    border-radius: 4px;             /* bordes redondeados */
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-select:focus {
+    background-color: #fff;          /* fondo al enfocar */
+    border-color: #970747;           /* borde al enfocar */
+    box-shadow: 0 0 8px rgba(102, 5, 48, 0.6); /* sombra suave */
+    color: #1a1a1a;
+    outline: none;
+}
+
+.input-group-text{
+    background-color: white;      /* color de fondo */
+    color: #1a1a1a;                 /* color del texto */
+    border: 0.5px solid #970747;      /* color del borde */
+    border-radius: 4px;             /* bordes redondeados */
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-check-input{
+    color: #1a1a1a;                 /* color del texto */
+    border: 0.5px solid #970747;      /* color del borde */
+    border-radius: 4px;             /* bordes redondeados */
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-check-input:focus {
+    border-color: #970747;           /* borde al enfocar */
+    box-shadow: 0 0 8px rgba(102, 5, 48, 0.6); /* sombra suave */
+    color: #1a1a1a;
+    outline: none;
+}
+
+.form .cuadro05{
+    height: auto;
+    margin-top: 10%;
+}
+
+.form p{
+    font-size: 1em;
+}
+
+.form img{
+    max-height: 750px;
+}
+
+.form button{
+    border-radius: 8px;
+    color: #970747;
+    background-color: #fef4e8;
+    border-color: #1a1a1a;
+    border-width: 0.1em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    object-fit: cover;        /* Mantiene el aspecto dentro del contenedor */
+    transition: transform 0.3s ease;
+}
+
+.form button:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    background-color: #fef4e8;
+    color: #970747;
+    border-color: #1a1a1a;
+}
+
+.form button:active {
+    background-color: #970747 !important;  /* Fondo al hacer clic */
+    color: #fef4e8 !important;               /* Color del texto */
+    border-color: #1a1a1a !important;      /* Color del borde */
+    transform: scale(0.98);     /* Efecto de presión */
+}
+
+.invalid-feedback{
+    color: red; 
+}
+

@@ -1,0 +1,140 @@
+
+.contenedorB .card{
+    border: #970747;
+    background-color: #970747;
+}
+
+
+.contenedorB img{
+    height: 100%;
+    width: 100%;
+}
+
+.contenedorB .carousel-item {
+    min-height: 300px;
+    }
+
+.contenedorB h1 a{
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+    color: #fef4e8;
+}
+
+.contenedorB .card-body{
+    background-color: #970747;
+}
+
+.contenedorB h1 {
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    color: #fef4e8;
+}
+
+.contenedorB p{
+    text-align: justify;
+    font-size: 1.1em;
+    text-align: justify;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    color: #fef4e8;
+}
+
+.contenedorB .card-title{
+    font-size: 2em;
+}
+
+.contenedorB .bold{
+    font-weight: 800;
+    font-size: 1.3em;
+}
+
+.contenedorB a{
+    text-decoration: none;
+}
+
+.contenedorB button{
+    border-radius: 8px;
+    color: #970747;
+    background-color: #fef4e8;
+    border-color: #1a1a1a;
+    border-width: 0.1em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    object-fit: cover;        /* Mantiene el aspecto dentro del contenedor */
+    transition: transform 0.3s ease;
+}
+
+.contenedorB button:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    background-color: #fef4e8;
+    color: #970747;
+    border-color: #1a1a1a;
+}
+
+.contenedorB button:active {
+    background-color: #970747 !important;  /* Fondo al hacer clic */
+    color: #fef4e8 !important;               /* Color del texto */
+    border-color: #1a1a1a !important;      /* Color del borde */
+    transform: scale(0.98);     /* Efecto de presión */
+}
+
+/*AJUSTES RESPONSIVE */
+
+@media (min-width:1400px){
+    .contenedorB .card-title{
+    font-size: 2.0em;
+    }
+    .contenedorB .bold{
+    font-size: 1.5em;
+    }
+    .contenedorB .light{
+    font-size: 1.3em;
+    }
+    .contenedorB .card{
+        margin-bottom: -4%;
+    }
+    .contenedorB .queques{
+        margin-bottom: -3%;
+    }
+}
+
+@media (max-width: 993px){
+    .contenedorB{
+        margin-top: 15%;
+    }
+    .contenedorB .carousel{
+        margin-left: 3%;
+    }
+}
+
+@media (max-width: 576px){
+    .contenedorB{
+        margin-top: 25%;
+    }
+    .contenedorB h1 {
+    font-size: 1.8em;
+    text-align: center;
+    }
+    .contenedorB .card-title{
+    font-size: 1.5em;
+    }
+    .contenedorB .carousel {
+    margin-left: 7%;
+    }
+    .contenedorB .bold{
+    font-size: 1.1em;
+    text-align: center;
+    }
+    .contenedorB p{
+    font-size: 1em;
+    justify-content: center;
+    }
+    .contenedorB button{
+    margin-right: 0%;
+    }
+}
+

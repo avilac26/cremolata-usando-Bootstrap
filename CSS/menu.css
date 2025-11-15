@@ -1,0 +1,93 @@
+/* este menú es para toda la página */
+/* Crema: #fef4e8  Negro: #1a1a1a  Vino1: #970747 Vino2: #660530 */
+
+
+/* color de header personalizado */
+.css-bg-cream{
+    background: #fef4e8;
+}
+
+/* personalización de las letras del menú */
+.nav-link{
+    color:#1a1a1a;
+    font-size: 1.1em;
+    font-weight: bolder;
+    font-family: 'Poppins', sans-serif;
+    object-fit: cover;        /* Mantiene el aspecto dentro del contenedor */
+    transition: transform 0.3s ease; /* Suaviza la animación */
+}
+
+/* personalización del hover de las palabras del menú */
+.nav-link:hover{
+    /* background: rgba(151, 7, 71, 0.3); */
+    color: #970747;
+    font-weight: 700;
+    transform: scale(1.05); /* Aumenta el tamaño un 10% */
+}
+
+/* personalización del botón del header */
+.btn-outline-vino {
+    color: #970747;
+    border-color: #970747;
+    font-family: 'Poppins', sans-serif;
+    border: 2px solid #970747;      /* color del borde */
+}
+
+/* personalización del hover del botón del header */
+.btn-outline-vino:hover {
+    background-color: #970747;
+    color: #fef4e8;
+    border-color: #970747;
+}
+
+/* personalización del hover del botón del header */
+.form-control {
+    background-color: white;      /* color de fondo */
+    color: #1a1a1a;                 /* color del texto */
+    border: 0.5px solid #1a1a1a;      /* color del borde */
+    border-radius: 4px;             /* bordes redondeados */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* personalización de la barra de búsqueda del header */
+.form-control:focus {
+    background-color: #fff;          /* fondo al enfocar */
+    border-color: #970747;           /* borde al enfocar */
+    box-shadow: 0 0 8px rgba(102, 5, 48, 0.6); /* sombra suave */
+    color: #1a1a1a;
+    outline: none;
+}
+
+/* personalización del color del ícono menú hamburguesa */
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23970747' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+
+}
+
+/* personalización  del ícono menú hamburguesa */
+.navbar-toggler {
+  border: 2px solid #970747; /* color vino */
+  border-radius: 4px;        /* opcional, bordes redondeados */
+}
+
+/* personalización del focus del ícono menú hamburguesa */
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(151, 7, 71, 0.5); /* color vino con transparencia */
+}
+
+
+/* eliminación de la x de la barra de búsqueda */
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+input[type="search"]::-moz-search-clear {
+    display: none;
+}
+
+/* personalización del movimineto de hover de los elementos en el menú hamburguesa */
+@media (max-width:992px){
+    .nav-link:hover{
+    transform: translate(5%);
+    }
+}
+

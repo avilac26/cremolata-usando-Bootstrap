@@ -1,0 +1,148 @@
+/*  estilo principal del index  */
+
+/*Importaciones*/
+@import url(menu.css);
+@import url(inicio/carruselSlogan.css);
+@import url(inicio/contenedorA.css);
+@import url(inicio/contenedorB.css);
+@import url(inicio/contenedorC.css);
+@import url(sobrenosotros.css);
+@import url(nuestrosproductos.css);
+@import url(contactanos.css);
+
+/* @import url(fontello.css);
+@import url(menu.css);
+@import url(inicio/carruselSlogan.css);
+@import url(inicio/carruselPrdouctos.css);
+@import url(inicio/contenedorA.css);
+@import url(inicio/contenedorBC.css);
+@import url(inicio/contenedorD.css);
+@import url(nuestrosproductos.css);
+@import url(contactanos.css);
+@import url(sobrenosotros.css);*/
+
+/*Paleta de colores: Crema: #fef4e8  Negro: #1a1a1a  Vino1: #970747 Vino2: #660530 */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+}
+
+/* #slogan {
+    background-color: tomato;
+} */
+
+#slogan p{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: #970747;
+}
+
+.shimmer {
+    font-weight: bold;
+    text-align: center;
+    position: relative;
+    color: #970747;
+    overflow: hidden;
+}
+
+/*Efecto brillante para el slogan principal */
+.shimmer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -100%;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(
+    120deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.6) 50%,
+    transparent 100%
+    );
+    animation: shimmer 5s infinite;
+}
+@keyframes shimmer {
+    0% {
+        right: -100%;
+    }
+    100% {
+        right: 100%;
+    }
+}
+
+.foot_er{
+    background: rgba(17,17,17,255);
+}
+
+footer h5{
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    font-size: 1.2em;
+    font-weight: 800;
+}
+
+footer p{
+    color: white !important;
+}
+
+.viñetas .nav-link {
+    color: white !important; 
+    font-weight: 300;
+}
+
+footer a{
+    text-decoration: none;
+}
+
+.foot_er .form-control:focus {
+    background-color: #fff;          /* fondo al enfocar */
+    border-color: #1a1a1a;           /* borde al enfocar */
+}
+
+.foot_er button{
+    border-radius: 8px;
+    color: #970747;
+    background-color: white;
+    border-color: #1a1a1a;
+    border-width: 0.1em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    object-fit: cover;        /* Mantiene el aspecto dentro del contenedor */
+    transition: transform 0.3s ease;
+}
+
+.foot_er button:hover{
+    transform: scale(1.1); /* Aumenta el tamaño un 10% */
+    background-color: white;
+    color: #1a1a1a;
+    border-color: #1a1a1a;
+}
+
+.foot_er button:active {
+    background-color: #1a1a1a !important;  /* Fondo al hacer clic */
+    color: white;               /* Color del texto */
+    border-color: white !important;      /* Color del borde */
+    transform: scale(0.98);     /* Efecto de presión */
+}
+
+.foot_er .btn{
+    color: #1a1a1a;
+}
+
+.foot_er i{
+    color: white;
+    font-size: 1.8em;
+    
+}
+
+/*AJUSTES RESPONSIVE*/
+
+
+
